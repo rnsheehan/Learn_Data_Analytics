@@ -3,7 +3,8 @@
 Introduction to Regression Analysis using python
 Build a linear model from a training data set
 
-
+This is an upgraded version of the file sklearn_practice.py
+Make sure to include the general routines from LifeSure.py
 
 """
 

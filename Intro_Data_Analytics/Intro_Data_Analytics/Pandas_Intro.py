@@ -35,13 +35,15 @@ import math
 import matplotlib.pyplot as plt
 
 def Example_1():
-    # introduction to pandas
-    # pandas are an R-like data frame
-    # used for computing statistics on an entire data set
+    """
+    introduction to pandas
+    pandas are an R-like data frame
+    used for computing statistics on an entire data set
 
-    # See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
+    See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
     
-    # R. Sheehan 8 - 9 - 2017
+    R. Sheehan 8 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_1()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -96,11 +98,13 @@ def Example_1():
         print(e)
 
 def Example_2():
-    # Compute the mean / average across a column of a dataframe
+    """
+    Compute the mean / average across a column of a dataframe
 
-    # See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
+    See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
 
-    # R. Sheehan 8 - 9 - 2017
+    R. Sheehan 8 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_2()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -136,11 +140,13 @@ def Example_2():
         print(e)
 
 def Example_3():
-    # Compute the variance across a column of a dataframe
+    """
+    Compute the variance across a column of a dataframe
 
-    # See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
+    See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
 
-    # R. Sheehan 8 - 9 - 2017
+    R. Sheehan 8 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_3()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -181,19 +187,22 @@ def Example_3():
         print(e)
 
 def Example_4():
-    # Compute the standard error of mean across a column of a dataframe
 
-    # See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
+    """
+    Compute the standard error of mean across a column of a dataframe
 
-    # Combined with the mean, the SEM enables you to establish a range around a mean that the majority 
-    # of any future replicate experiments will most likely fall within.
-            
+    See https://www.randalolson.com/2012/08/06/statistical-analysis-made-easy-in-python/ for details
+
+    Combined with the mean, the SEM enables you to establish a range around a mean that the majority 
+    of any future replicate experiments will most likely fall within.
+
+    R. Sheehan 8 - 9 - 2017
+    """
+
     # A single SEM will usually envelop 68% of the possible replicate means and two SEMs envelop 95% of the 
     # possible replicate means. Two SEMs are called the “estimated 95% confidence interval.” The confidence 
     # interval is estimated because the exact width depend on how many replicates you have; this 
     # approximation is good when you have more than 20 replicates.
-
-    # R. Sheehan 8 - 9 - 2017
 
     FUNC_NAME = ".Example_4()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -231,10 +240,12 @@ def Example_4():
         print(e)
 
 def Example_5():
-    # Another dataframe handling example
-    # See https://scipy-lectures.org/packages/statistics/index.html#statistics for details
+    """
+    Another dataframe handling example
+    See https://scipy-lectures.org/packages/statistics/index.html#statistics for details
 
-    # R. Sheehan 11 - 9 - 2017
+    R. Sheehan 11 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_5()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -295,9 +306,12 @@ def Example_5():
         print(e)
 
 def Example_6():
+    """
+    plotting data from a dataframe
+    https://scipy-lectures.org/packages/statistics/auto_examples/plot_pandas.html#sphx-glr-packages-statistics-auto-examples-plot-pandas-py
 
-    # plotting data from a dataframe
-    # https://scipy-lectures.org/packages/statistics/auto_examples/plot_pandas.html#sphx-glr-packages-statistics-auto-examples-plot-pandas-py
+    R. Sheehan 11 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_6()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
@@ -336,8 +350,12 @@ def Example_6():
 
 def Example_7():
 
-    # plotting data from a subset of the dataframe
-    # https://scipy-lectures.org/packages/statistics/auto_examples/plot_pandas.html#sphx-glr-packages-statistics-auto-examples-plot-pandas-py
+    """
+    plotting data from a subset of a dataframe
+    https://scipy-lectures.org/packages/statistics/auto_examples/plot_pandas.html#sphx-glr-packages-statistics-auto-examples-plot-pandas-py
+
+    R. Sheehan 11 - 9 - 2017
+    """
 
     FUNC_NAME = ".Example_7()" # use this in exception handling messages
     ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME

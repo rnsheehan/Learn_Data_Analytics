@@ -12,6 +12,7 @@ R. Sheehan 9 - 1 - 2026
 import sys
 import os
 import Pandas_Intro
+import Statistics_Intro
 
 def main():
     pass
@@ -23,4 +24,6 @@ if __name__ == '__main__':
 
     print(pwd)
 
-    Pandas_Intro.Example_5()
+    #Pandas_Intro.Example_5()
+
+    Statistics_Intro.Example_7()
