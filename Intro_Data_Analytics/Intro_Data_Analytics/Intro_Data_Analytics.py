@@ -11,6 +11,7 @@ R. Sheehan 9 - 1 - 2026
 
 import sys
 import os
+import Pandas_Intro
 
 def main():
     pass
@@ -21,3 +22,5 @@ if __name__ == '__main__':
     pwd = os.getcwd() # get current working directory
 
     print(pwd)
+
+    Pandas_Intro.Example_6()
