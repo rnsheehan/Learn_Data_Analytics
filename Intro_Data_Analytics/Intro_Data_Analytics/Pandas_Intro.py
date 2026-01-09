@@ -334,7 +334,7 @@ def Example_6():
         print(ERR_STATEMENT)
         print(e)
 
-def Example_6():
+def Example_7():
 
     # plotting data from a subset of the dataframe
     # https://scipy-lectures.org/packages/statistics/auto_examples/plot_pandas.html#sphx-glr-packages-statistics-auto-examples-plot-pandas-py

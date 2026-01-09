@@ -23,4 +23,4 @@ if __name__ == '__main__':
 
     print(pwd)
 
-    Pandas_Intro.Example_6()
+    Pandas_Intro.Example_5()

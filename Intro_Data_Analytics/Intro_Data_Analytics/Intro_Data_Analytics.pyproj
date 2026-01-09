@@ -22,6 +22,7 @@
   <ItemGroup>
     <Compile Include="Intro_Data_Analytics.py" />
     <Compile Include="Pandas_Intro.py" />
+    <Compile Include="Regression_Intro.py" />
     <Compile Include="Statistics_Intro.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
