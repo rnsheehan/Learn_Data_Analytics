@@ -13,6 +13,7 @@ import sys
 import os
 import Pandas_Intro
 import Statistics_Intro
+import Regression_Intro
 
 def main():
     pass
@@ -24,6 +25,7 @@ if __name__ == '__main__':
 
     print(pwd)
 
-    #Pandas_Intro.Example_5()
+    #Pandas_Intro.Example_7()
+    #Statistics_Intro.Example_7()
 
-    Statistics_Intro.Example_7()
+    Regression_Intro.Example_6()
