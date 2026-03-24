@@ -508,3 +508,84 @@ def Example_7():
     except Exception as e:
         print(ERR_STATEMENT)
         print(e)
+
+
+def Example_KS_Test():
+
+    """
+    Examine the Kolmorgorov-Smirnov Test to see if two distributions are the same
+
+    R. Sheehan 24 - 3 - 2026
+    """
+
+    FUNC_NAME = ".Example_KS_Test()" # use this in exception handling messages
+    ERR_STATEMENT = "Error: " + MOD_NAME_STR + FUNC_NAME
+
+    try:
+        # Official documentation KS-Test
+        # https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kstest.html
+        # https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test
+
+        # Suppose we wish to test the null hypothesis that a sample is distributed according to the standard normal. 
+        # We choose a confidence level of 95%; that is, we will reject the null hypothesis in favor of the alternative if the p-value is less than 0.05.
+        # In this case the NH will be rejected since the data is uniformly distributed, and we wish to compare it to the standard normal
+        # In a 1-sample test you're comparing the data set to a known distribution, the question being is the data set drawn from the distribution
+        # In a 2-sample test you're comparing two data sets to each other, the question being are the data sets drawn from the same distribution
+
+        alpha = 0.05
+        # Example 1 compare uniformly distributed data with normally distributed data
+        rng = numpy.random.default_rng()
+        kstest = scipy.stats.kstest( scipy.stats.uniform.rvs(size=100, random_state=rng), scipy.stats.norm.cdf)
+        print("KS Ex1 1-sample test")
+        print("Null-Hypothesis: Data is distributed according to standard normal")
+        print("Data is actually uniformly distributed")
+        if kstest.pvalue < alpha:
+            print("Reject the Null-Hypothesis p < %(v1)0.2f"%{"v1":alpha})    
+        else:
+            print("Accept the Null-Hypothesis p > %(v1)0.2f"%{"v1":alpha})
+        print("ks_stat = %(v1)0.5f, p = %(v2)0.5f"%{"v1":kstest.statistic, "v2":kstest.pvalue})
+        print()
+
+        # Example 2 compare normally distributed data with normally distributed data
+        x = scipy.stats.norm.rvs(size=100, random_state=rng)
+        kstest = scipy.stats.kstest( x, scipy.stats.norm.cdf)
+        print("KS Ex2 1-sample test")
+        print("Null-Hypothesis: Data is distributed according to standard normal")
+        print("Data is actually normally distributed")
+        if kstest.pvalue < alpha:
+            print("Reject the Null-Hypothesis p < %(v1)0.2f"%{"v1":alpha})    
+        else:
+            print("Accept the Null-Hypothesis p > %(v1)0.2f"%{"v1":alpha})
+        print("ks_stat = %(v1)0.5f, p = %(v2)0.5f"%{"v1":kstest.statistic, "v2":kstest.pvalue})
+        print()
+
+        # Example 3 compare normally distributed data from a tail with normally distributed data
+        x = scipy.stats.norm.rvs(size=100, loc=0.5, random_state=rng)
+        kstest = scipy.stats.kstest( x, scipy.stats.norm.cdf, alternative = 'less')
+        print("KS Ex3 1-sample test")
+        print("Null-Hypothesis: Data is distributed according to standard normal")
+        print("Data is normally distributed, but skewed towards the tails")
+        if kstest.pvalue < alpha:
+            print("Reject the Null-Hypothesis p < %(v1)0.2f"%{"v1":alpha})    
+        else:
+            print("Accept the Null-Hypothesis p > %(v1)0.2f"%{"v1":alpha})
+        print("ks_stat = %(v1)0.5f, p = %(v2)0.5f"%{"v1":kstest.statistic, "v2":kstest.pvalue})
+        print()
+
+        # Example 4 compare two sets of data to see if they are drawn from the same distribution
+        sample1 = scipy.stats.laplace.rvs(size=105, random_state=rng)
+        sample2 = scipy.stats.laplace.rvs(size=95, random_state=rng)
+        kstest = scipy.stats.kstest( sample1, sample2 )
+        print("KS Ex4 2-sample test")
+        print("Null-Hypothesis: Data is distributed according to the same distribution")
+        print("Both data sets are distributed according to laplace distribution")
+        if kstest.pvalue < alpha:
+            print("Reject the Null-Hypothesis p < %(v1)0.2f"%{"v1":alpha})    
+        else:
+            print("Accept the Null-Hypothesis p > %(v1)0.2f"%{"v1":alpha})
+        print("ks_stat = %(v1)0.5f, p = %(v2)0.5f"%{"v1":kstest.statistic, "v2":kstest.pvalue})
+        print()
+
+    except Exception as e:
+        print(ERR_STATEMENT)
+        print(e)

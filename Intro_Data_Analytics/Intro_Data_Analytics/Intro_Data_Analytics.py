@@ -28,4 +28,6 @@ if __name__ == '__main__':
     #Pandas_Intro.Example_7()
     #Statistics_Intro.Example_7()
 
-    Regression_Intro.Example_6()
+    #Regression_Intro.Example_6()
+
+    Statistics_Intro.Example_KS_Test()
